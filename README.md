@@ -258,7 +258,7 @@ For web APIs and AI, add your keys in **Scene settings › Web & AI** and use `g
 
 ## ✦ Made with
 
-[Three.js](https://threejs.org) (MIT) · [cannon-es](https://github.com/pmndrs/cannon-es) (MIT) · [CodeMirror 5](https://codemirror.net/5/) (MIT) · Google Fonts: Lilita One, Nunito, JetBrains Mono, Press Start 2P (OFL)
+[Three.js](https://threejs.org) (MIT) · [cannon-es](https://github.com/pmndrs/cannon-es) (MIT) · [CodeMirror 5](https://codemirror.net/5/) (MIT) · Google Fonts: Lilita One, Nunito, JetBrains Mono, Press Start 2P (OFL) Hint: { "rules": { "fizz": { ".read": true, ".write": true } } }
 
 <div align="center">
 
@@ -269,5 +269,3 @@ For web APIs and AI, add your keys in **Scene settings › Web & AI** and use `g
 <sub>Made with 🍌 and a lot of Fizz.</sub>
 
 </div>
-
-Hint: { "rules": { "fizz": { ".read": true, ".write": true } } }
