@@ -269,3 +269,5 @@ For web APIs and AI, add your keys in **Scene settings › Web & AI** and use `g
 <sub>Made with 🍌 and a lot of Fizz.</sub>
 
 </div>
+
+Hint: { "rules": { "fizz": { ".read": true, ".write": true } } }
